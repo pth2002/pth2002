@@ -111,12 +111,16 @@ def card(days: list[dict], total: int, theme: dict) -> str:
     width = GX + grid_w + 40
     height = 356
 
-    months, last = [], None
+    starts, last = [], None
     for day in days:
         if day["row"] == 0 and day["date"].month != last:
             last = day["date"].month
-            if day["week"] < weeks - 2:
-                months.append(f'<text x="{day["x"]}" y="{GY - 12}" fill="{t["faint"]}">{MONTHS[last - 1]}</text>')
+            starts.append(day)
+    months = []
+    for i, day in enumerate(starts):
+        ends = starts[i + 1]["week"] if i + 1 < len(starts) else weeks
+        if ends - day["week"] > 2:                   # no room for the name of a cut-off month
+            months.append(f'<text x="{day["x"]}" y="{GY - 12}" fill="{t["faint"]}">{MONTHS[day["date"].month - 1]}</text>')
     weekdays = "".join(
         f'<text x="{GX - 12}" y="{GY + row * STEP + 12}" text-anchor="end" fill="{t["faint"]}">{name}</text>'
         for row, name in ((1, "Mon"), (3, "Wed"), (5, "Fri")))
@@ -154,10 +158,10 @@ def card(days: list[dict], total: int, theme: dict) -> str:
     </g>'''
 
     def stat(x: int, value: str, label: str) -> str:
-        return (f'<text x="{x}" y="92" font-family="{SANS}" font-size="26" font-weight="700" fill="{t["text"]}">{value}</text>'
-                f'<text x="{x}" y="114" font-family="{MONO}" font-size="12" fill="{t["faint"]}">{label}</text>')
+        return (f'<text x="{x}" y="92" text-anchor="end" font-family="{SANS}" font-size="26" font-weight="700" fill="{t["text"]}">{value}</text>'
+                f'<text x="{x}" y="114" text-anchor="end" font-family="{MONO}" font-size="12" fill="{t["faint"]}">{label}</text>')
     busy = f'{busiest["count"]} on {busiest["date"]:%b %d}' if busiest and busiest["count"] else "none yet"
-    legend_x = width - 40 - 5 * STEP
+    legend_x = width - 80 - 5 * STEP
     legend = "".join(f'<rect x="{legend_x + i * STEP}" y="{GY + 7 * STEP + 12}" width="{CELL}" height="{CELL}" rx="4" fill="{c}"/>'
                      for i, c in enumerate(t["levels"]))
 
@@ -172,8 +176,8 @@ def card(days: list[dict], total: int, theme: dict) -> str:
   <text x="32" y="46" font-family="{MONO}" font-size="13" font-weight="700" letter-spacing="1.2" fill="{t["faint"]}">CONTRIBUTIONS · LAST 12 MONTHS</text>
   <text x="30" y="104" font-family="{SANS}" font-size="52" font-weight="700" letter-spacing="-1.5" fill="{t["accent"]}">{total:,}</text>
   <text x="{40 + len(f"{total:,}") * 30}" y="102" font-family="{SANS}" font-size="18" fill="{t["muted"]}">contributions, one commit at a time</text>
-  {stat(width - 320, f"{best_week}", "in my best week")}
-  {stat(width - 170, busy, "busiest day")}
+  {stat(width - 250, f"{best_week}", "in my best week")}
+  {stat(width - 40, busy, "busiest day")}
   <g font-family="{MONO}" font-size="12">{"".join(months)}{weekdays}</g>
   <g>{"".join(cells)}</g>
   <g clip-path="url(#grid)">
@@ -183,7 +187,7 @@ def card(days: list[dict], total: int, theme: dict) -> str:
   <g font-family="{MONO}" font-size="12" fill="{t["faint"]}">
     <text x="{legend_x - 10}" y="{GY + 7 * STEP + 24}" text-anchor="end">less</text>
     {legend}
-    <text x="{legend_x + 5 * STEP + 6}" y="{GY + 7 * STEP + 24}">more</text>
+    <text x="{width - 40}" y="{GY + 7 * STEP + 24}" text-anchor="end">more</text>
   </g>
 </svg>
 '''
