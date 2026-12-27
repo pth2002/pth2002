@@ -10,7 +10,18 @@
 
 <h3 align="center">Hi, I'm Taiheng. I make the best.</h3>
 
-I work on reinforcement learning for LLMs, memory for long-running agents, and evaluation that holds up under a second look. Everything below ships with code you can run today.
+I work on reinforcement learning for LLMs, memory for long-running agents, and evaluation that holds up under a second look. Every project below ships with code you can run today.
+
+## <img src="./assets/mark-papers.svg" width="26" height="26" alt="" /> Papers
+
+<p>
+  <a href="https://warwick.ac.uk/fac/sci/dcs/aamas2027/"><img src="./assets/logo-aamas2027.png" height="92" alt="AAMAS 2027, Ha Noi" /></a>&nbsp;&nbsp;
+  <a href="https://jmlr.org/tmlr/"><img src="./assets/logo-tmlr.png" height="92" alt="Transactions on Machine Learning Research" /></a>
+</p>
+
+- **[Same State, Different Decision: Order Sensitivity in Tool-Calling LLM Agents](https://github.com/pth2002/swap-test)** <img src="https://img.shields.io/badge/AAMAS_2027-accepted-2563EB?style=flat-square" alt="Accepted at AAMAS 2027" /><br>Same two tool calls, opposite order, and the agent can fail. For one model, the swap changed the outcome on 30 of 233 pairs. A plain rerun changed 1.
+- **[Correcting Selection Bias in Oracle Routing Headroom for Conversational Memory Retrieval](https://github.com/pth2002/shuffle-axis-null)** <a href="https://openreview.net/forum?id=6yR2QUf51I"><img src="https://img.shields.io/badge/TMLR-accepted-112467?style=flat-square" alt="Accepted at TMLR, on OpenReview" /></a><br>Feed it pure noise, and a common evaluation still reports a gain. With that illusion removed, a 0.069 MRR gain on LoCoMo becomes −0.003.
+- **[Organizational AGI: From Autonomous Agents to Self-Evolving Organizations](https://github.com/NoetixAI/awesome-org-agi)** <a href="https://arxiv.org/abs/2612.31967"><img src="https://img.shields.io/badge/arXiv-2612.31967-b31b1b?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv 2612.31967" /></a> <a href="https://huggingface.co/papers/2612.31967"><img src="https://img.shields.io/badge/HF-paper-FFD21E?style=flat-square&logo=huggingface&logoColor=white" alt="Hugging Face paper page" /></a><br>Co-author, with NoetixAI Research. How AI agents can work as a lasting organization instead of a temporary chat, with an analysis of 210 agent architectures and benchmarks.
 
 ## <img src="./assets/mark-built.svg" width="26" height="26" alt="" /> What I've built
 
