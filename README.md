@@ -16,7 +16,8 @@ I work on reinforcement learning for LLMs, memory for long-running agents, and e
 
 <p>
   <a href="https://warwick.ac.uk/fac/sci/dcs/aamas2027/"><img src="./assets/logo-aamas2027.png" height="92" alt="AAMAS 2027, Ha Noi" /></a>&nbsp;&nbsp;
-  <a href="https://jmlr.org/tmlr/"><img src="./assets/logo-tmlr.png" height="92" alt="Transactions on Machine Learning Research" /></a>
+  <a href="https://jmlr.org/tmlr/"><img src="./assets/logo-tmlr.png" height="92" alt="Transactions on Machine Learning Research" /></a>&nbsp;&nbsp;
+  <a href="https://huggingface.co/papers/2612.31967"><img src="./assets/logo-huggingface.png" height="92" alt="Hugging Face Daily Papers" /></a>
 </p>
 
 - **[Same State, Different Decision: Order Sensitivity in Tool-Calling LLM Agents](https://github.com/pth2002/swap-test)** <img src="https://img.shields.io/badge/AAMAS_2027-accepted-2563EB?style=flat-square" alt="Accepted at AAMAS 2027" /><br>Same two tool calls, opposite order, and the agent can fail. For one model, the swap changed the outcome on 30 of 233 pairs. A plain rerun changed 1.
