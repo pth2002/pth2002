@@ -13,7 +13,7 @@
 
 <p align="center">
   I work on reinforcement learning for LLMs, memory for long-running agents, and evaluation that holds up under a second look.<br>
-  Two papers accepted, at AAMAS 2027 and TMLR. Every project below ships with code you can run today.
+  One paper published in TMLR, one accepted at AAMAS 2027. Every project below ships with code you can run today.
 </p>
 
 ## <img src="./assets/mark-papers.svg" width="26" height="26" align="center" alt="" /> Papers
@@ -26,7 +26,7 @@
 
 - **[Same State, Different Decision: Order Sensitivity in Tool-Calling LLM Agents](https://github.com/pth2002/swap-test)** <a href="https://warwick.ac.uk/fac/sci/dcs/aamas2027/"><img src="https://img.shields.io/badge/AAMAS_2027-accepted-2563EB?style=flat-square" alt="Accepted at AAMAS 2027" align="center" /></a> <a href="https://github.com/pth2002/swap-test"><img src="https://img.shields.io/badge/code-1f2328?style=flat-square&logo=github&logoColor=white" alt="Code on GitHub" align="center" /></a><br>Same two tool calls, opposite order, and the agent can fail. The swap test catches it: 30 of 233 outcomes changed for one model, against 1 for a plain rerun.
 
-- **[Correcting Selection Bias in Oracle Routing Headroom for Conversational Memory Retrieval](https://github.com/pth2002/shuffle-axis-null)** <a href="https://openreview.net/forum?id=6yR2QUf51I"><img src="https://img.shields.io/badge/TMLR-accepted-112467?style=flat-square" alt="Accepted at TMLR, on OpenReview" align="center" /></a> <a href="https://github.com/pth2002/shuffle-axis-null"><img src="https://img.shields.io/badge/code-1f2328?style=flat-square&logo=github&logoColor=white" alt="Code on GitHub" align="center" /></a><br>Pure noise in, a gain out. The shuffle-axis null exposes it: an apparent 0.069 MRR gain on LoCoMo drops to −0.003.
+- **[Correcting Selection Bias in Oracle Routing Headroom for Conversational Memory Retrieval](https://github.com/pth2002/shuffle-axis-null)** <a href="https://openreview.net/forum?id=6yR2QUf51I"><img src="https://img.shields.io/badge/TMLR-published-112467?style=flat-square" alt="Published in TMLR, on OpenReview" align="center" /></a> <a href="https://github.com/pth2002/shuffle-axis-null"><img src="https://img.shields.io/badge/code-1f2328?style=flat-square&logo=github&logoColor=white" alt="Code on GitHub" align="center" /></a><br>Pure noise in, a gain out. The shuffle-axis null exposes it: an apparent 0.069 MRR gain on LoCoMo drops to −0.003.
 
 - **[Organizational AGI: From Autonomous Agents to Self-Evolving Organizations](https://github.com/NoetixAI/awesome-org-agi)** <a href="https://huggingface.co/papers/2612.31967"><img src="https://img.shields.io/badge/HF_Daily_Papers-reached_%231-FFD21E?style=flat-square&logo=huggingface&logoColor=white" alt="Reached #1 on Hugging Face Daily Papers" align="center" /></a> <a href="https://arxiv.org/abs/2612.31967"><img src="https://img.shields.io/badge/arXiv-2612.31967-b31b1b?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv 2612.31967" align="center" /></a><br>Most AI agent teams are a temporary group chat. This paper lays out how to build one that lasts as an organization, with an analysis of 210 agent architectures and benchmarks.
 
